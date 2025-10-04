@@ -59,6 +59,27 @@ body {
     order: 4;
     margin: 20px;
     right: 100px;
+    filter: invert(100%);
+    z-index: 0;
+}
+
+.header h5 {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #EE0065;
+    position: absolute;
+    margin: 20px;
+    right: 90px;
+    top: 5px;
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    color: white;
+    z-index: 1;
 }
 
 
@@ -69,4 +90,99 @@ body {
     order: 5;
     margin: 20px;
     right: 20px;
+    filter: invert(100%);
+}
+
+.items {
+    display: grid;
+    justify-items: center;
+}
+
+.item1 {
+    grid-area: 1 / 1 / 1 / 3;
+    align-self: start;
+    margin-top: 100px;
+    height: 250px;
+    width: 350px;
+    background-color: #000E41;
+    border: 5px solid white;
+    border-radius: 20px;
+    padding: 8px 16px;
+    display: grid;   
+    place-items: center;
+}
+
+.item2 {
+    grid-area: 1 / 3 / 1 / 5;
+    align-self: start;
+    margin-top: 100px;
+    height: 250px;
+    width: 350px;
+    background-color: #000E41;
+    border: 5px solid white;
+    border-radius: 20px;
+    padding: 8px 16px;
+    display: grid;   
+    place-items: center;
+}
+
+.item3 {
+    grid-area: 1 / 5 / 1 / 7;
+    align-self: start;
+    margin-top: 100px;
+    height: 250px;
+    width: 350px;
+    background-color: #000E41;
+    border: 5px solid white;
+    border-radius: 20px;
+    padding: 8px 16px;
+    display: grid;   
+    place-items: center;
+}
+
+.item_text {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    position: relative;
+    top: 0%;
+    margin-bottom: 5px;
+}
+
+.item_text h3 {
+    color: white;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    font-size: 23px;
+}
+
+
+.item_text h4 {
+    margin-left: 5px;
+    color: rgba(255, 255, 255, 0.693);
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+}
+
+.items img {
+    margin-top: 10px;
+    width: 100px;
+    height: 100px;
+    align-self: start;
+    justify-self: center;
+}
+
+.items button {
+    align-self: end;
+    margin-bottom: 5px;
+    background-color: #326497;
+    color: white;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    height: 90%;
+    width: 90%;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
 }
