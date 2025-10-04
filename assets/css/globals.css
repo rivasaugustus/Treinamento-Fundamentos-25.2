@@ -63,9 +63,10 @@ body {
     z-index: 0;
 }
 
-.header h5 {
+#item_qtd {
     width: 20px;
     height: 20px;
+    border: none;
     border-radius: 50%;
     background-color: #EE0065;
     position: absolute;
@@ -80,6 +81,7 @@ body {
     font-weight: bold;
     color: white;
     z-index: 1;
+    cursor: pointer;
 }
 
 

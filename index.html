@@ -2,17 +2,17 @@
 <html>
     <head>
         <meta charset="UTF-8">
-        <title>PetShop</title>
+        <title>Puffle Store</title>
         <link rel="stylesheet" href="./assets/css/globals.css">
     </head>
     <body>
         <div class="header">
             <img src="./assets/imgs/blue_puffle.png" alt="blue_puffle" id="logo_png">
             <img src="./assets/imgs/cart.png" alt="cart" id="cart_png">
-            <h5 id="item_qtd">0</h5>
+            <button id="item_qtd"></button>
             <img src="./assets/imgs/exit.png" alt="exit" id="exit_png">
             <h1>Puffle Store</h1>
-            <h4>Olá, {User} !</h4>
+            <h4>Olá, NTecDaSilvaJR!</h4>
         </div>
         <div class="body">
             <div class="items">
@@ -22,7 +22,7 @@
                         <h3>Puffle Azul</h3>
                         <h4>- 400 coins</h4>
                     </div>
-                    <button type="button" name="item1cart">Adicionar ao carrinho</button>
+                    <button type="button" id="item1cart">Adicionar ao carrinho</button>
                 </div>
                 <div class="item2">
                     <img src="./assets/imgs/rainbow_puffle.png" alt="rainbow_puffle" id="rainbow_puffle_png">
@@ -30,7 +30,7 @@
                         <h3>Puffle Arco-Íris</h3>
                         <h4>- 800 coins</h4>
                     </div>
-                    <button type="button" name="item1cart">Adicionar ao carrinho</button>
+                    <button type="button" id="item2cart">Adicionar ao carrinho</button>
                 </div>
                 <div class="item3">
                     <img src="./assets/imgs/golden_puffle.png" alt="golden_puffle" id="golden_puffle_png">
@@ -38,9 +38,10 @@
                         <h3>Puffle Dourado</h3>
                         <h4>- 5000 coins</h4>
                     </div>
-                    <button type="button" name="item1cart">Adicionar ao carrinho</button>
+                    <button type="button" id="item3cart">Adicionar ao carrinho</button>
                 </div>
             </div>
         </div>
+        <script src="./assets/js/index.js"></script>
     </body>
 </html>
